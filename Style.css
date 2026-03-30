@@ -1,0 +1,12 @@
+.navbar-nav {
+    color: white;
+}
+.form-control {
+    background-color: rgb(76, 73, 73) !important;
+    color: white !important;
+}
+
+.form-control::placeholder {
+  color: #ddd !important;
+}
+
